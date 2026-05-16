@@ -1,0 +1,84 @@
+{
+  "compilerOptions": {
+    "target": "ES2017",
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "strict": true,
+    "noEmit": true,
+    "esModuleInterop": true,
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react-jsx",
+    "incremental": true,
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ],
+      "@components/*": [
+        "./src/components/*"
+      ],
+      "@baseline-components/*": [
+        "./src/baseline-components/*"
+      ],
+      "@features/*": [
+        "./src/features/*"
+      ],
+      "@hooks": [
+        "./src/hooks/index.ts"
+      ],
+      "@utils": [
+        "./src/utils/index.ts"
+      ],
+      "@lib": [
+        "./src/lib/index.ts"
+      ],
+      "@handlers": [
+        "./src/handlers/index.ts"
+      ],
+      "@services": [
+        "./src/services/index.ts"
+      ],
+      "@constants/*": [
+        "./src/constants/*"
+      ],
+      "@constants": [
+        "./src/constants/index.ts"
+      ],
+      "@types/*": [
+        "./src/types/*"
+      ],
+      "@locale/*": [
+        "./src/locale/*"
+      ],
+      "@providers": [
+        "./src/providers/index.ts"
+      ],
+      "@context": [
+        "./src/context/index.ts"
+      ]
+    }
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts",
+    "**/*.mts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
+}

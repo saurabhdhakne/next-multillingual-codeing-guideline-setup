@@ -1,0 +1,9 @@
+{
+    "common": {
+        "welcome": "Welcome",
+        "loading": "Loading...",
+        "error": "Something went wrong",
+        "tryAgain": "Try again",
+        "notFound": "404 - Page Not Found"
+    }
+}
